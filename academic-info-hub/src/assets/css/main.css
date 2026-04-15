@@ -1,0 +1,14 @@
+/* 1. LOS IMPORTS SIEMPRE PRIMERO */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Roboto:wght@400;500;700&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* 2. CONFIGURACIÓN DEL TEMA */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+
+  /* colores oficiales aquí */
+  --color-uapa-blue: #003366;
+  --color-uapa-gold: #FFCC00;
+}
